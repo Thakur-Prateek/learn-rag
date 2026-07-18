@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prateek Thakur | Resume</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+:root{
+    --accent:#2563eb;
+    --text:#111827;
+    --muted:#6b7280;
+    --light:#f3f4f6;
+    --border:#e5e7eb;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(0,0,0,.05);
+    --radius:16px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f5f7fb;
+    color:var(--text);
+    line-height:1.45;
+}
+
+.page{
+    width:210mm;
+    min-height:297mm;
+    margin:25px auto;
+    background:white;
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+    padding:26px;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    align-items:flex-start;
+    padding-bottom:18px;
+    border-bottom:2px solid var(--light);
+}
+
+.hero-left h1{
+    font-size:34px;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.hero-left h2{
+    font-size:17px;
+    color:var(--accent);
+    font-weight:600;
+    margin-top:6px;
+}
+
+.location{
+    margin-top:8px;
+    color:var(--muted);
+    font-size:14px;
+}
+
+.contact{
+    display:grid;
+    gap:8px;
+    font-size:13px;
+    color:var(--muted);
+    text-align:right;
+}
+
+.contact i{
+    width:18px;
+    color:var(--accent);
+}
+
+.contact a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.grid{
+    margin-top:22px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:22px;
+}
+
+.section{
+    margin-bottom:20px;
+}
+
+.section-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:700;
+    color:var(--accent);
+    margin-bottom:12px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:var(--shadow);
+}
+
+.summary{
+    font-size:14px;
+    color:#374151;
+}
+
+.timeline{
+    position:relative;
+    margin-left:8px;
+    padding-left:20px;
+    border-left:2px solid var(--light);
+}
+
+.role{
+    position:relative;
+    margin-bottom:22px;
+}
+
+.role:before{
+    content:"";
+    position:absolute;
+    left:-27px;
+    top:5px;
+    width:11px;
+    height:11px;
+    background:var(--accent);
+    border-radius:50%;
+}
+
+.company{
+    font-size:17px;
+    font-weight:700;
+}
+
+.position{
+    font-weight:600;
+    margin-top:3px;
+}
+
+.meta{
+    font-size:12px;
+    color:var(--muted);
+    margin:5px 0 10px;
+}
+
+.role p{
+    font-size:13px;
+    color:#374151;
+}
+
+.role ul{
+    margin-top:8px;
+    padding-left:18px;
+}
+
+.role li{
+    font-size:13px;
+    margin-bottom:5px;
+    color:#374151;
+}
+
+.edu-item{
+    margin-bottom:18px;
+}
+
+.edu-item h4{
+    font-size:15px;
+    margin-bottom:4px;
+}
+
+.edu-item p{
+    font-size:13px;
+    color:var(--muted);
+}
+
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.badge{
+    background:#eff6ff;
+    color:var(--accent);
+    border:1px solid #dbeafe;
+    border-radius:999px;
+    padding:7px 11px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.list{
+    display:grid;
+    gap:10px;
+}
+
+.list div{
+    font-size:13px;
+    color:#374151;
+}
+
+.list i{
+    color:var(--accent);
+    width:18px;
+}
+
+@media print{
+
+body{
+background:white;
+}
+
+.page{
+margin:0;
+box-shadow:none;
+width:210mm;
+min-height:297mm;
+}
+
+}
+
+@media(max-width:900px){
+
+.page{
+width:100%;
+padding:20px;
+}
+
+.hero{
+flex-direction:column;
+}
+
+.contact{
+text-align:left;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="hero">
+
+<div class="hero-left">
+<h1>Prateek Thakur</h1>
+
+<h2>Onboarding @WebEngage | Master's CS @SAU | Passionate About Product Innovation | Building a Future in Tech Leadership</h2>
+
+<div class="location">
+<i class="fa-solid fa-location-dot"></i>
+New Delhi, Delhi, India
+</div>
+
+</div>
+
+<div class="contact">
+
+<div><i class="fa-solid fa-phone"></i>8809500558</div>
+
+<div><i class="fa-solid fa-envelope"></i>prateek.thakur6@gmail.com</div>
+
+<div>
+<i class="fa-brands fa-linkedin"></i>
+<a href="https://www.linkedin.com/in/prateek-thakur" target="_blank">
+www.linkedin.com/in/prateek-thakur
+</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="grid">
+
+<div>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-user"></i>
+Professional Summary
+</div>
+
+<div class="card summary">
+
+I manage complex, multi-stakeholder onboarding projects at WebEngage — translating ambiguous client requirements into structured delivery plans, writing BRDs, and coordinating cross-functional teams to hit fixed timelines. I've worked across insurance, e-commerce, and MEA markets, recognised with a CEO Award. My background is technical (M.Sc. Computer Science, NB-IoT research with 38% battery efficiency improvement) but my focus is on the product side — understanding user needs, structuring requirements clearly, and driving delivery with data. Transitioning into Product Management, particularly in data-heavy or regulated environments. Open to Junior PM and Associate PM roles.
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-briefcase"></i>
+Experience
+</div>
+
+<div class="card">
+
+<div class="timeline">
+
+<div class="role">
+
+<div class="company">WebEngage</div>
+
+<div class="position">Customer Onboarding Associate</div>
+
+<div class="meta">
+April 2025 – Present • Gurugram, Haryana, India
+</div>
+
+</div>
+
+<div class="role">
+
+<div class="company">WebEngage</div>
+
+<div class="position">Customer Onboarding</div>
+
+<div class="meta">
+November 2024 – April 2025 • Gurugram, Haryana, India
+</div>
+
+</div>
+
+<div class="role">
+
+<div class="company">IoTIoT.in</div>
+
+<div class="position">Project Intern</div>
+
+<div class="meta">
+July 2021 – August 2021 • Pune, Maharashtra, India
+</div>
+
+<p>
+Role: Engaged in an intensive AI Project Internship, focusing on Convolutional Neural Networks (CNN) and transfer learning techniques.
+</p>
+
+<ul>
+
+<li>Research and Development: Conducted a detailed study of current transfer learning processes to identify areas for performance enhancement.</li>
+
+<li>Technical Implementation: Applied transfer learning to MobileNetV2-SSDLite using TensorFlow, optimizing the model training process.</li>
+
+<li>Documentation: Created a comprehensive step-by-step guide to implement transfer learning, facilitating future projects and training initiatives.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-graduation-cap"></i>
+Education
+</div>
+
+<div class="card">
+
+<div class="edu-item">
+
+<h4>South Asian University</h4>
+
+<p>M.Sc, Computer Science</p>
+
+<p>August 2022 – June 2024</p>
+
+</div>
+
+<div class="edu-item">
+
+<h4>Jagannath International Management School, Vasant Kunj</h4>
+
+<p>Bachelor's Computer Application-BCA, Computer Science</p>
+
+<p>August 2019 – July 2022</p>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<div>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-code"></i>
+Skills
+</div>
+
+<div class="card">
+
+<div class="badges">
+
+<span class="badge">Program Management</span>
+
+<span class="badge">Customer Onboarding</span>
+
+<span class="badge">Customer Success</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-certificate"></i>
+Certifications
+</div>
+
+<div class="card">
+
+<div class="list">
+
+<div><i class="fa-solid fa-check"></i>Introduction to Generative AI</div>
+
+<div><i class="fa-solid fa-check"></i>Learning Path Specialization</div>
+
+<div><i class="fa-solid fa-check"></i>Pre Office Hands-on Workshop</div>
+
+<div><i class="fa-solid fa-check"></i>Introduction to Networking</div>
+
+<div><i class="fa-solid fa-check"></i>Product Management Essentials</div>
+
+<div><i class="fa-solid fa-check"></i>Postman API Fundamentals Student Expert</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-title">
+<i class="fa-solid fa-language"></i>
+Languages
+</div>
+
+<div class="card">
+
+<div class="list">
+
+<div><i class="fa-solid fa-circle"></i>Hindi (Professional Working)</div>
+
+<div><i class="fa-solid fa-circle"></i>English (Professional Working)</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
